@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的個人網站</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF8F5;
+    color: #625653;
+}
+
+.container {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+    color: #846b50;
+}
+
+header p {
+    color: #a28b70;
+    letter-spacing: 2px;
+}
+
+.main-photo {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.card {
+    background: #FFFFFF;
+    padding: 25px;
+    margin-top: 22px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px #eadbd7;
+}
+
+h2 {
+    color: #927553;
+    border-bottom: 1px solid #e7dccb;
+    padding-bottom: 10px;
+}
+
+.profile p {
+    font-size: 16px;
+    line-height: 2;
+}
+
+.hobby {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hobby span {
+    background: #eee3d2;
+    padding: 12px 18px;
+    border-radius: 25px;
+}
+
+.links a {
+    display: inline-block;
+    background: #927553;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 25px;
+}
+
+.links a:hover {
+    background: #6f563b;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #a28b70;
+    font-size: 13px;
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        margin: 10px auto;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    .main-photo {
+        height: 200px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <p>WELCOME TO MY PERSONAL WEBSITE</p >
+    <h1>Hello, I'm Me.</h1>
+    <p>探索生活中的美好與樂趣</p >
+</header>
+<!-- 個人照片 -->
+<img
+    src="我的圖片.jpg"
+    alt="我的個人照片"
+    class="main-photo">
+
+<div class="card profile">
+    <h2>01 / 個人資料</h2>
+    <p>姓名：陳蔓而</p >
+    <p>學號：114100396</p >
+</div>
+
+<div class="card">
+    <h2>02 / 關於我</h2>
+    <p>
+        大家好！很高興能在這裡認識大家。
+        我是一個喜歡探索生活的人，平時最喜歡到處品嚐美食、旅遊，也樂於接觸和學習各種不同的新事物。
+        希望未來能和大家一起交流、分享，互相學習與成長，還請大家多多指教！♡♡♡
+    </p >
+</div>
+
+<div class="card">
+    <h2>03 / 我的興趣</h2>
+    <div class="hobby">
+        <span>✈️ 旅遊</span>
+        <span>🍰 美食</span>
+        <span>🎬 動漫</span>
+        <span>📚 學習</span>
+    </div>
+</div>
+<!-- 04 喜歡的網站 -->
+<div class="card links">
+    <h2>04 / 喜歡的網站</h2>
+
+    <a href="https://www.google.com/ "
+       target="_blank"
+       rel="noopener noreferrer">
+       Google
+    </a >
+
+    <a href="https://www.youtube.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+       YouTube
+    </a >
+
+    
+    
+</div>
+
+    
+</div>
+
+
+<footer>
+    Thank you for visiting my website ♡
+    <p>© 2026 My Personal Website</p >
+</footer>
+
+</div>
+
+</body>
+</html>
